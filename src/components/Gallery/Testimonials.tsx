@@ -50,11 +50,6 @@ export default function TestimonialsSection({ testimonials, photos }: Testimonia
             >
               <p className="text-gray-700 text-lg mb-4">"{currentTestimonial.text}"</p>
               <div className="flex items-center justify-center md:justify-start gap-4 mt-4">
-                <img
-                  src={currentTestimonial.photo}
-                  alt={currentTestimonial.name}
-                  className="h-12 w-12 rounded-full object-cover"
-                />
                 <div>
                   <p className="font-semibold text-gray-900">{currentTestimonial.name}</p>
                   {currentTestimonial.rating && (

@@ -3,48 +3,411 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
+  /* =========================================================
+     FONTS
+     ========================================================= */
+
+  --font-sans: var(--font-inter), sans-serif;
+  --font-serif: var(--font-playfair), Georgia, serif;
+  --font-mono: var(--font-geist-mono);
+
+
+  /* =========================================================
+     KARWAN-E-BAWA COLORS
+     ========================================================= */
+
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-  --color-sidebar-ring: var(--sidebar-ring);
-  --color-sidebar-border: var(--sidebar-border);
-  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
-  --color-sidebar-accent: var(--sidebar-accent);
-  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
-  --color-sidebar-primary: var(--sidebar-primary);
-  --color-sidebar-foreground: var(--sidebar-foreground);
-  --color-sidebar: var(--sidebar);
-  --color-chart-5: var(--chart-5);
-  --color-chart-4: var(--chart-4);
-  --color-chart-3: var(--chart-3);
-  --color-chart-2: var(--chart-2);
-  --color-chart-1: var(--chart-1);
-  --color-ring: var(--ring);
-  --color-input: var(--input);
-  --color-border: var(--border);
-  --color-destructive: var(--destructive);
-  --color-accent-foreground: var(--accent-foreground);
-  --color-accent: var(--accent);
-  --color-muted-foreground: var(--muted-foreground);
-  --color-muted: var(--muted);
-  --color-secondary-foreground: var(--secondary-foreground);
-  --color-secondary: var(--secondary);
-  --color-primary-foreground: var(--primary-foreground);
+
   --color-primary: var(--primary);
-  --color-popover-foreground: var(--popover-foreground);
-  --color-popover: var(--popover);
-  --color-card-foreground: var(--card-foreground);
+  --color-primary-foreground: var(--primary-foreground);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
   --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-destructive: var(--destructive);
+
+
+  /* =========================================================
+     SIDEBAR
+     ========================================================= */
+
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+
+  /* =========================================================
+     RADIUS
+     ========================================================= */
+
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
 }
 
+
+/* =========================================================
+   KARWAN-E-BAWA BRAND VARIABLES
+   ========================================================= */
+
+:root {
+
+  /* Brand Gold */
+  --gold: #c9a24a;
+  --gold-light: #dfc477;
+  --gold-dark: #a9822e;
+
+  /* Dark Brand */
+  --charcoal: #11110f;
+  --charcoal-soft: #1a1916;
+
+  /* Light Brand */
+  --ivory: #faf9f6;
+  --cream: #f4f1e8;
+
+  /* Radius */
+  --radius: 0.65rem;
+
+
+  /* =======================================================
+     MAIN COLORS
+     ======================================================= */
+
+  --background: #faf9f6;
+  --foreground: #171714;
+
+
+  /* =======================================================
+     CARDS
+     ======================================================= */
+
+  --card: #ffffff;
+  --card-foreground: #171714;
+
+
+  /* =======================================================
+     POPOVERS
+     ======================================================= */
+
+  --popover: #ffffff;
+  --popover-foreground: #171714;
+
+
+  /* =======================================================
+     PRIMARY
+     Gold is the main brand color
+     ======================================================= */
+
+  --primary: #c9a24a;
+  --primary-foreground: #11110f;
+
+
+  /* =======================================================
+     SECONDARY
+     Dark charcoal
+     ======================================================= */
+
+  --secondary: #11110f;
+  --secondary-foreground: #ffffff;
+
+
+  /* =======================================================
+     ACCENT
+     Soft cream
+     ======================================================= */
+
+  --accent: #f4f1e8;
+  --accent-foreground: #171714;
+
+
+  /* =======================================================
+     MUTED
+     ======================================================= */
+
+  --muted: #f1eee6;
+  --muted-foreground: #6f6b61;
+
+
+  /* =======================================================
+     BORDERS & INPUTS
+     ======================================================= */
+
+  --border: #e5e0d5;
+  --input: #e5e0d5;
+
+
+  /* =======================================================
+     FOCUS RING
+     ======================================================= */
+
+  --ring: #c9a24a;
+
+
+  /* =======================================================
+     DESTRUCTIVE
+     ======================================================= */
+
+  --destructive: #b42318;
+
+
+  /* =======================================================
+     CHART COLORS
+     ======================================================= */
+
+  --chart-1: #c9a24a;
+  --chart-2: #8f7438;
+  --chart-3: #4f4a3d;
+  --chart-4: #d9c27a;
+  --chart-5: #74643a;
+
+
+  /* =======================================================
+     SIDEBAR
+     ======================================================= */
+
+  --sidebar: #11110f;
+  --sidebar-foreground: #ffffff;
+
+  --sidebar-primary: #c9a24a;
+  --sidebar-primary-foreground: #11110f;
+
+  --sidebar-accent: #1d1c19;
+  --sidebar-accent-foreground: #ffffff;
+
+  --sidebar-border: #302e29;
+  --sidebar-ring: #c9a24a;
+}
+
+
+/* =========================================================
+   DARK MODE
+   ========================================================= */
+
+.dark {
+
+  --background: #11110f;
+  --foreground: #f7f5ef;
+
+  --card: #191815;
+  --card-foreground: #f7f5ef;
+
+  --popover: #191815;
+  --popover-foreground: #f7f5ef;
+
+  --primary: #d2ad59;
+  --primary-foreground: #11110f;
+
+  --secondary: #24221d;
+  --secondary-foreground: #f7f5ef;
+
+  --muted: #24221d;
+  --muted-foreground: #aaa59a;
+
+  --accent: #24221d;
+  --accent-foreground: #f7f5ef;
+
+  --border: #34312a;
+  --input: #34312a;
+
+  --ring: #d2ad59;
+
+  --destructive: #e05252;
+
+  --chart-1: #d2ad59;
+  --chart-2: #9b8249;
+  --chart-3: #6e634b;
+  --chart-4: #e0c982;
+  --chart-5: #87784f;
+
+  --sidebar: #11110f;
+  --sidebar-foreground: #f7f5ef;
+
+  --sidebar-primary: #d2ad59;
+  --sidebar-primary-foreground: #11110f;
+
+  --sidebar-accent: #24221d;
+  --sidebar-accent-foreground: #f7f5ef;
+
+  --sidebar-border: #34312a;
+  --sidebar-ring: #d2ad59;
+}
+
+
+/* =========================================================
+   BASE STYLES
+   ========================================================= */
+
+@layer base {
+
+  /*
+   IMPORTANT:
+   Your original CSS had:
+   
+   - {
+   
+   That is invalid CSS.
+   It should be:
+   
+   * {
+  */
+
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+
+  body {
+    @apply bg-background text-foreground;
+
+    margin: 0;
+    min-height: 100vh;
+
+    font-family: var(--font-inter), sans-serif;
+
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-playfair), Georgia, serif;
+  }
+
+
+  ::selection {
+    background: var(--gold);
+    color: var(--charcoal);
+  }
+}
+
+
+/* =========================================================
+   BRAND COLOR UTILITIES
+   ========================================================= */
+
+.text-gold {
+  color: var(--gold);
+}
+
+.text-gold-light {
+  color: var(--gold-light);
+}
+
+.text-gold-dark {
+  color: var(--gold-dark);
+}
+
+.bg-gold {
+  background-color: var(--gold);
+}
+
+.bg-gold-light {
+  background-color: var(--gold-light);
+}
+
+.bg-gold-dark {
+  background-color: var(--gold-dark);
+}
+
+.bg-charcoal {
+  background-color: var(--charcoal);
+}
+
+.bg-charcoal-soft {
+  background-color: var(--charcoal-soft);
+}
+
+.bg-ivory {
+  background-color: var(--ivory);
+}
+
+.bg-cream {
+  background-color: var(--cream);
+}
+
+
+/* =========================================================
+   GOLD GRADIENT
+   ========================================================= */
+
+.gold-gradient {
+  background: linear-gradient(
+    135deg,
+    #a9822e 0%,
+    #c9a24a 35%,
+    #dfc477 50%,
+    #c9a24a 65%,
+    #a9822e 100%
+  );
+}
+
+
+/* =========================================================
+   GOLD TEXT
+   ========================================================= */
+
+.gold-text {
+  background: linear-gradient(
+    135deg,
+    #a9822e,
+    #dfc477,
+    #c9a24a
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  color: transparent;
+}
+
+
+/* =========================================================
+   MARQUEE
+   ========================================================= */
+
 @keyframes marquee {
-  0% { transform: translateX(100%); }
-  100% { transform: translateX(-100%); }
+
+  0% {
+    transform: translateX(100%);
+  }
+
+  100% {
+    transform: translateX(-100%);
+  }
+
 }
 
 .animate-marquee {
@@ -52,109 +415,69 @@
   animation: marquee 18s linear infinite;
 }
 
+
+/* =========================================================
+   FADE UP
+   ========================================================= */
+
 @keyframes fade-up {
+
   0% {
     opacity: 0;
     transform: translateY(20px);
   }
+
   100% {
     opacity: 1;
     transform: translateY(0);
   }
+
 }
 
 .animate-fade-up {
   animation: fade-up 0.6s ease-out forwards;
 }
 
-:root {
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-  --chart-1: oklch(0.646 0.222 41.116);
-  --chart-2: oklch(0.6 0.118 184.704);
-  --chart-3: oklch(0.398 0.07 227.392);
-  --chart-4: oklch(0.828 0.189 84.429);
-  --chart-5: oklch(0.769 0.188 70.08);
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
+
+/* =========================================================
+   CUSTOM SCROLLBAR
+   ========================================================= */
+
+::-webkit-scrollbar {
+  width: 8px;
 }
 
-.dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
-  --chart-1: oklch(0.488 0.243 264.376);
-  --chart-2: oklch(0.696 0.17 162.48);
-  --chart-3: oklch(0.769 0.188 70.08);
-  --chart-4: oklch(0.627 0.265 303.9);
-  --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.556 0 0);
+::-webkit-scrollbar-track {
+  background: var(--ivory);
 }
 
-@layer base {
-  * {
-    @apply border-border outline-ring/50;
-  }
-  body {
-    @apply bg-background text-foreground;
-  }
+::-webkit-scrollbar-thumb {
+  background: var(--gold);
+  border-radius: 999px;
+}
 
-  /* Hide scrollbar for Chrome, Safari and Opera */
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gold-dark);
+}
+
+
+/* =========================================================
+   HIDE SCROLLBAR
+   ========================================================= */
+
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
 
-/* Hide scrollbar for IE, Edge and Firefox */
 .no-scrollbar {
-  -ms-overflow-style: none; 
+  -ms-overflow-style: none;
   scrollbar-width: none;
 }
-}
+
+
+/* =========================================================
+   3D UTILITIES
+   ========================================================= */
 
 .perspective {
   perspective: 1200px;
@@ -171,4 +494,3 @@
 .rotate-y-180 {
   transform: rotateY(180deg);
 }
-
