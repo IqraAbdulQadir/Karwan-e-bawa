@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState } from "react";
@@ -8,40 +9,52 @@ import TestimonialsSection from "@/components/Gallery/Testimonials";
 import CTAButton from "@/components/Gallery/CTAButton";
 
 const images: { type: "image"; src: string; alt: string }[] = [
-
-  { type: "image", src: "/images/gallery1.jpg", alt: "Founder meetig with officials" },
-  { type: "image", src: "/images/gallery2.jpg", alt: "Piligrims in haram" },
-  { type: "image", src: "/images/gallery5.jpg", alt: "Airplane group" },
-  { type: "image", src: "/images/gallery4.jpg", alt: "Piligims at airport" },
-  { type: "image", src: "/images/gallery6.jpg", alt: "Piligrims descending plane" },
+  {
+    type: "image",
+    src: "/images/gallery1.jpg",
+    alt: "Founder meeting with officials",
+  },
+  {
+    type: "image",
+    src: "/images/gallery2.jpg",
+    alt: "Pilgrims in Haram",
+  },
+  {
+    type: "image",
+    src: "/images/gallery5.jpg",
+    alt: "Airplane group",
+  },
+  {
+    type: "image",
+    src: "/images/gallery4.jpg",
+    alt: "Pilgrims at airport",
+  },
+  {
+    type: "image",
+    src: "/images/gallery6.jpg",
+    alt: "Pilgrims descending plane",
+  },
 ];
 
 const testimonials = [
   {
     name: "Ahmad Khan",
-  
     text: "The journey was life-changing, everything organized beautifully.",
     rating: 5,
+    photo: "/images/avatar1.png",
   },
   {
     name: "Sara Ali",
-    
     text: "Amazing experience, staff were very helpful and caring.",
     rating: 5,
+    photo: "/images/avatar2.png",
   },
   {
     name: "Bilal Hussain",
-   
     text: "I felt spiritually refreshed and everything went smoothly.",
     rating: 4,
+    photo: "/images/avatar3.png",
   },
-];
-
-const testimonialPhotos = [
-  "/images/testimonials/photo1.jpg",
-  "/images/testimonials/photo2.jpg",
-  "/images/testimonials/photo3.jpg",
-  "/images/testimonials/photo4.jpg",
 ];
 
 export default function GalleryPage() {
@@ -72,15 +85,11 @@ export default function GalleryPage() {
         />
       )}
 
-      {/* Testimonials + Photos Section */}
-      <TestimonialsSection
-        testimonials={testimonials}
-        photos={testimonialPhotos}
-      />
+      {/* Testimonials Section */}
+      <TestimonialsSection testimonials={testimonials} photos={[]} />
 
+      {/* CTA */}
       <CTAButton />
-
-
     </div>
   );
 }
